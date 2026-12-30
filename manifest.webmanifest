@@ -1,0 +1,17 @@
+{
+  "name": "My Little Life",
+  "short_name": "My Little Life",
+  "description": "Tu espacio personal",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ed",
+  "theme_color": "#30231f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
